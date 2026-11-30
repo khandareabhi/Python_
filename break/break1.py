@@ -4,7 +4,6 @@ print(type(arr))
 
 for i in arr:
     if(i==2):
-
         break
     
     if(i==4):
