@@ -1,6 +1,6 @@
 arr=[1,2,3,5,6,7]
 
-print(type(arr))
+print(type(arr)) # return the type 
 
 for i in arr:
     if(i==2):
