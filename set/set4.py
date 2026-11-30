@@ -5,6 +5,7 @@ print(type(set)) # return type
 print(set)
 
 set.add(20)
+set.add(90)
 
 set.remove(4)
 
