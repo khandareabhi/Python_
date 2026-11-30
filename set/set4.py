@@ -1,6 +1,6 @@
 set={2,3,4,5,6,,89,7,8,9}
 
-print(type(set))
+print(type(set)) # return type
 
 print(set)
 
