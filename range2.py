@@ -1,4 +1,4 @@
-num=int(input("Enter the number: "))
+num=int(input("Enter the number: ")) # get input from user 
 
 for i in range(1,num):
     if(i%2==0): # even number condition check
