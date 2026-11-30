@@ -1,7 +1,7 @@
-try:
+ try:
     age=int(input("Enter your age in that: "))
 
-
+# age get the input from user
     if age<0:
         raise ValueError("Age cannot be negative")
     elif age>0:
