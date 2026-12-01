@@ -7,7 +7,7 @@ for i in range(num):
     ar.append(num1)
 
 
-print(ar)
+print(ar) # print the ar
 
 for i in ar:
     if i<0:
