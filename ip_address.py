@@ -1,6 +1,6 @@
 import socket
 
-website=input("Enter the website: ")
+website=input("Enter the website: ")# user input get 
 
 
 ip=socket.gethostbyname(website)# socket important use ther method
