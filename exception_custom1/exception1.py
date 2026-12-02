@@ -10,7 +10,7 @@ def validate_age(age):
         print("Age is valid",age)
 
 try:
-    age = int(input("Enter your age: "))
+    age = int(input("Enter your age: ")) #try use ther exception handling use there
     validate_age(age)
 except AgeinvalidError as e:
     print("Error: ",e)
