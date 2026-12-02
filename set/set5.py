@@ -4,7 +4,7 @@ print(type(set1))
 
 print(set1)# print set  1
 
-list=list(set1)
+list=list(set1)# list set 1
 
 list.insert(2,3)
 
