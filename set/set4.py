@@ -1,10 +1,11 @@
-set={2,3,4,5,6,7,8,9}
+set={2,3,4,5,6,,89,7,8,9}
 
-print(type(set))
+print(type(set)) # return type
 
 print(set)
 
 set.add(20)
+set.add(90)
 
 set.remove(4)
 
