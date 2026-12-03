@@ -6,6 +6,7 @@ dict={
 }
 
 total=0
+
 for value in dict.values():
     print(value)
     
