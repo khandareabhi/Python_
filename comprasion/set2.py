@@ -1,4 +1,4 @@
 odd={x for x in range(1,23) if x %2!=0}
 
-print("odd numbers are upto 23: ",odd)
+print("odd numbers are upto 23: ",odd)  # PRINT THE ODD NUMBER UPTO 23
 
