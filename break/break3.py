@@ -5,7 +5,7 @@ target=int(input("Enter a number: ")) # get the input from the user
 for i in arr: # get one one value from the arr list
     
     if(i==target):
-        print("Found the target number: ",target)
+        print("Found the target number: ",target) 
         break
 else:
     print("Target number not found: ",target)
