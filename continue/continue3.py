@@ -16,4 +16,4 @@ for i in ar:
     total+=i
 
 
-print(total)
+print(total) # print the value
