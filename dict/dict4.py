@@ -1,6 +1,5 @@
 dict=
-{
-    
+{ 
     "name":"Abhi",
     "age":12,
     "city":"pune",
