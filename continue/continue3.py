@@ -1,4 +1,5 @@
 num=int(input("Enter a number: "))
+
 ar=[]
 total=0
 
