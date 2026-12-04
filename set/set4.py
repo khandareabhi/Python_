@@ -6,6 +6,7 @@ print(set)
 
 set.add(20)
 set.add(90)
+set.add(80)
 
 set.remove(4)
 
