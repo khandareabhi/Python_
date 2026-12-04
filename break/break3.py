@@ -1,6 +1,6 @@
 arr=[2,3,4,5,6,7,8,9]
 
-target=int(input("Enter a number: "))
+target=int(input("Enter a number: ")) # get the input from the user
 
 for i in arr:
     if(i==target):
