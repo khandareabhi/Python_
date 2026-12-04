@@ -5,5 +5,6 @@ dict={
     "country":"india"
 }
 
+
 for value in dict.values():
     print(value)
