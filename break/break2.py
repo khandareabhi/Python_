@@ -1,5 +1,5 @@
 
-num=int(input("Enter a number: "))
+num=int(input("Enter a number: ")) # input from user
 
 
 for i in range(num):
