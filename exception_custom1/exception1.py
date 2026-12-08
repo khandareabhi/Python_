@@ -3,7 +3,6 @@ class AgeinvalidError(Exception):
     pass
 
 
-
 def validate_age(age): # use user defined functions 
     if age<0:
         raise AgeinvalidError("Age cannnot be negative")
