@@ -3,7 +3,6 @@ num=int(input("Enter a number: "))
 ar=[]
 
 total=0
-
 for i in range(num):
     num1=int(input("Enter a number: "))
     ar.append(num1)
