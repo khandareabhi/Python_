@@ -6,7 +6,5 @@ dict1={
 }
 
 print(dict1.keys())
-
 print(dict1.values())
-
 print(dict1.items())
