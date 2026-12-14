@@ -1,3 +1,3 @@
 add = lambda a, b: a + b
 
-print(add(40, 50))
+print(add(40, 60))
