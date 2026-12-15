@@ -5,7 +5,7 @@ print(type(tuple1))
 tuple2=list(tuple1)
 
 tuple2.append(6)
-tuple2.append(5)
+tuple2.append(7)
 
 
 tuple1=tuple(tuple2)
