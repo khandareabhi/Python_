@@ -4,7 +4,7 @@ print(type(arr)) # return the type
 
 for i in arr:
     if(i==2): # break the condition in 2
-        break
+        continue
     
     if(i==4):
         break
