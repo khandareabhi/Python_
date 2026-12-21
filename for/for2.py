@@ -1,3 +1,3 @@
 arr=[2,3,4,5,6,7,8,9,40,7,80,20,7,8,40]
-for i in arr:
-    print(i)
+for j in arr:
+    print(j)
