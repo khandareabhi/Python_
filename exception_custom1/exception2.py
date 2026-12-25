@@ -10,5 +10,5 @@
 except ValueError as e: # ValueError is used their 
     print("Error: ",e)
 
-except Exception as e: #Exception is used their
+except Exception as e: 
     print("An unexpected error occurred: ", e)
