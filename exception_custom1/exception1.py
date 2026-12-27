@@ -4,7 +4,7 @@ class AgeinvalidError(Exception):
 
 def validate_age(age): # use user defined functions 
     if age<0:
-        raise AgeinvalidError("Age cannnot be negative")
+        raise AgeinvalidError("Age can  be negative")
         
     elif age>0:
         print("Age is valid",age)
