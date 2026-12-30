@@ -5,7 +5,7 @@ for i in range(num): # using range function is well
 
     if(i==4):
         continue
-    if(i==9):
+    if(i==8):
         break 
     
     print(i)
