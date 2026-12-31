@@ -6,6 +6,7 @@ dict={
     "roll_no:14
 }
 
+
 dict.pop("country")
 
 for key,value in dict.items():
